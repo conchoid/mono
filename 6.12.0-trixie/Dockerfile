@@ -1,4 +1,4 @@
-# Docker Hub: conchoid/mono:v6.12.0-3-trixie
+# Docker Hub: conchoid/mono:v6.12.0-4-trixie
 FROM debian:trixie-slim
 
 # Set environment variables

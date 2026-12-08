@@ -6,6 +6,6 @@ Build and push the `6.12.0-trixie` image for Linux amd64 and arm64 with Docker B
 
 ```sh
 docker buildx build --platform linux/amd64,linux/arm64 \
-  --tag conchoid/mono:v6.12.0-3-trixie \
+  --tag conchoid/mono:v6.12.0-4-trixie \
   --push 6.12.0-trixie
 ```
